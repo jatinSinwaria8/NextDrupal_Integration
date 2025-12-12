@@ -1,0 +1,47 @@
+uuid: 4dbaaa7a-7155-472e-8c34-e9566d0be6a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+  module:
+    - block_content
+    - comment
+    - contact
+    - field_ui
+    - file
+    - filter
+    - media
+    - node
+    - paragraphs
+    - rest
+    - search
+    - shortcut
+    - system
+    - taxonomy
+_core:
+  default_config_hash: cFrlqjtkTfvY3RGccjJkPf1SGIfJ942IrxTLWAO4mgA
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access comments'
+  - 'access content'
+  - 'access shortcuts'
+  - 'access site-wide contact form'
+  - 'administer block_content display'
+  - 'administer comment display'
+  - 'administer contact_message display'
+  - 'administer media display'
+  - 'administer node display'
+  - 'administer paragraph display'
+  - 'administer rest resources'
+  - 'administer taxonomy_term display'
+  - 'administer user display'
+  - 'delete own files'
+  - 'post comments'
+  - 'search content'
+  - 'skip comment approval'
+  - 'use text format basic_html'
+  - 'view media'

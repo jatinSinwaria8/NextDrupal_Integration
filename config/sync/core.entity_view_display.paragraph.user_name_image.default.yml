@@ -1,0 +1,48 @@
+uuid: 5f7ac44f-2a6b-42a7-b56e-74055f840246
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.user_name_image.field_background
+    - field.field.paragraph.user_name_image.field_user_image
+    - field.field.paragraph.user_name_image.field_user_name
+    - image.style.user_image
+    - paragraphs.paragraphs_type.user_name_image
+  module:
+    - image
+id: paragraph.user_name_image.default
+targetEntityType: paragraph
+bundle: user_name_image
+mode: default
+content:
+  field_background:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: user_background
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_user_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: user_image
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_user_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

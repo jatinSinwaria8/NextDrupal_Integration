@@ -1,0 +1,8 @@
+uuid: 483b939e-4e0b-4d95-9046-b387c28c571c
+langcode: en
+status: true
+dependencies: {  }
+id: all-articles
+label: 'All Articles'
+description: ''
+locked: false

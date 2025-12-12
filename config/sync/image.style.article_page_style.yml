@@ -1,0 +1,17 @@
+uuid: 1b6098ec-110b-45bf-86d3-b33a94aee2d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: article_page_style
+label: 'Single article page'
+effects:
+  a16306b3-79c4-47a0-bdcc-bdce7ec1cbee:
+    uuid: a16306b3-79c4-47a0-bdcc-bdce7ec1cbee
+    id: focal_point_crop
+    weight: 1
+    data:
+      width: 640
+      height: 360
+      crop_type: focal_point

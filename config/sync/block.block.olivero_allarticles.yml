@@ -1,0 +1,25 @@
+uuid: c8809138-fa35-48e2-9a9f-e220318d5cb9
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.all-articles
+  module:
+    - system
+  theme:
+    - olivero
+id: olivero_allarticles
+theme: olivero
+region: sidebar
+weight: 0
+provider: null
+plugin: 'system_menu_block:all-articles'
+settings:
+  id: 'system_menu_block:all-articles'
+  label: 'All Articles'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

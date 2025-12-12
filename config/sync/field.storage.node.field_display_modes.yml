@@ -1,0 +1,27 @@
+uuid: d25bbfba-f97a-4eff-aeda-d736cb0aa103
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_display_modes
+field_name: field_display_modes
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: full
+      label: full
+    -
+      value: teaser
+      label: teaser
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

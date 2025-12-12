@@ -1,0 +1,31 @@
+uuid: 52a0f601-a7e7-45dd-a303-4bdee85f7585
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.manual_users
+    - field.storage.block_content.field_user
+    - paragraphs.paragraphs_type.user_name_image
+  module:
+    - entity_reference_revisions
+id: block_content.manual_users.field_user
+field_name: field_user
+entity_type: block_content
+bundle: manual_users
+label: User
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      user_name_image: user_name_image
+    negate: 0
+    target_bundles_drag_drop:
+      user_name_image:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

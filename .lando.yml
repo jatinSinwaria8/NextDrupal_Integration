@@ -1,0 +1,20 @@
+name: nextsite
+recipe: drupal11
+config:
+  php: "8.3"
+  via: apache:2.4
+  database: mysql:8.0
+  composer_version: 2-latest
+  drush: ^13
+  webroot: web
+
+tooling:
+  phpcs:
+    service: appserver
+    cmd: "/app/vendor/bin/phpcs --standard=Drupal,DrupalPractice --extensions=php,module,inc,install,test,profile,theme,css,info,txt,md,yml,js "
+    description: 'Run phpcs for given folder or file.'
+  phpcbf:
+    service: appserver
+    cmd: "/app/vendor/bin/phpcbf --standard=Drupal,DrupalPractice --extensions=php,module,inc,install,test,profile,theme,css,info,txt,md,yml,js "
+    description: 'Fixes the coding standards as much it can.'
+

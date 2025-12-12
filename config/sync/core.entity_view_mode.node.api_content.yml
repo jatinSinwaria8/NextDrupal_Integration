@@ -1,0 +1,11 @@
+uuid: 4faada26-0596-4794-b79c-68cac91cda57
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.api_content
+label: api_content
+description: null
+targetEntityType: node
+cache: true

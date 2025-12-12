@@ -1,0 +1,31 @@
+uuid: 03e8fb35-ec54-4758-a69a-5145dae27aea
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:manual_users:8ee66927-18e0-47e5-b523-134f804a6b79'
+  module:
+    - block_content
+    - system
+  theme:
+    - olivero
+id: olivero_superheros
+theme: olivero
+region: footer_top
+weight: 0
+provider: null
+plugin: 'block_content:8ee66927-18e0-47e5-b523-134f804a6b79'
+settings:
+  id: 'block_content:8ee66927-18e0-47e5-b523-134f804a6b79'
+  label: Superheros
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  response_status:
+    id: response_status
+    negate: false
+    status_codes:
+      - 200

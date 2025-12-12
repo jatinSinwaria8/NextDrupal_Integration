@@ -1,0 +1,9 @@
+services:
+  image_style_metadata.jsonapi_image_style_metadata_subscriber:
+    class: Drupal\image_style_metadata\EventSubscriber\JsonApiImageStyleMetadataSubscriber
+    arguments:
+      - '@entity_type.manager'
+      - '@entity_field.manager'
+      - '@entity_display.repository'
+    tags:
+      - { name: event_subscriber }

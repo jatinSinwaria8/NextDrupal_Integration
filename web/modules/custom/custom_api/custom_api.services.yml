@@ -1,0 +1,5 @@
+services:
+  custom_api.views_jsonapi_response_subscriber:
+    class: Drupal\custom_api\EventSubscriber\ViewsJsonApiResponseSubscriber
+    tags:
+      - { name: event_subscriber }

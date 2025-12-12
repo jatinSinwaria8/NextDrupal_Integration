@@ -1,0 +1,17 @@
+uuid: ead29066-43f1-489b-b89d-756c2fa355c6
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: user_background
+label: 'User Background'
+effects:
+  62f9df55-52f5-4673-b6b3-f190db4e5c5f:
+    uuid: 62f9df55-52f5-4673-b6b3-f190db4e5c5f
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 640
+      height: 360
+      crop_type: focal_point

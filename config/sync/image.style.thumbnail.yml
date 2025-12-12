@@ -1,0 +1,28 @@
+uuid: 21aa657b-e06a-45db-8820-2325f9019846
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: JXYDC3SLZUXSwnTjR9rBo6uZF3vDSZd8S7EA5ZOH7kM
+name: thumbnail
+label: 'Thumbnail (100×100)'
+effects:
+  1cfec298-8620-4749-b100-ccb6c4500779:
+    uuid: 1cfec298-8620-4749-b100-ccb6c4500779
+    id: image_scale
+    weight: 0
+    data:
+      width: 100
+      height: 100
+      upscale: false
+  c4eb9942-2c9e-4a81-949f-6161a44b6559:
+    uuid: c4eb9942-2c9e-4a81-949f-6161a44b6559
+    id: image_convert_avif
+    weight: 2
+    data:
+      extension: webp
+  e3f88be4-233e-40a8-bbf2-411bd85b6a83:
+    uuid: e3f88be4-233e-40a8-bbf2-411bd85b6a83
+    id: image_desaturate
+    weight: 3
+    data: {  }

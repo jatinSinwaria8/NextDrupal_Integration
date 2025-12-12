@@ -1,0 +1,38 @@
+uuid: f4f7dd5c-b56d-42a2-95cc-691fcc08f741
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.api_content
+    - field.field.node.page.body
+    - field.field.node.page.field_page_tags
+    - node.type.page
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: M_Y8L5tfmhx7DR143E05YyZSpvgil6VFvqcfBWykalg
+id: node.page.api_content
+targetEntityType: node
+bundle: page
+mode: api_content
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  field_page_tags:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    weight: 101
+    region: content
+hidden: {  }

@@ -1,0 +1,41 @@
+uuid: 166affd2-e299-4f18-9d04-6094fb49fd91
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.restricted_html
+  module:
+    - block_content
+    - comment
+    - contact
+    - field_ui
+    - filter
+    - media
+    - node
+    - paragraphs
+    - rest
+    - search
+    - system
+    - taxonomy
+_core:
+  default_config_hash: 6WavjUYXIegP9AAg2zXGx54MWIVoomC3SZhNiqe-Dyk
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access comments'
+  - 'access content'
+  - 'access site-wide contact form'
+  - 'administer block_content display'
+  - 'administer comment display'
+  - 'administer contact_message display'
+  - 'administer media display'
+  - 'administer node display'
+  - 'administer paragraph display'
+  - 'administer rest resources'
+  - 'administer taxonomy_term display'
+  - 'administer user display'
+  - 'search content'
+  - 'use text format restricted_html'
+  - 'view media'

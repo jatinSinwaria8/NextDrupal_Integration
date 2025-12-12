@@ -1,0 +1,21 @@
+uuid: 71f8881f-467a-4252-ba21-4d3f1c133425
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_display_modes
+    - node.type.article
+  module:
+    - options
+id: node.article.field_display_modes
+field_name: field_display_modes
+entity_type: node
+bundle: article
+label: 'Display Mode'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

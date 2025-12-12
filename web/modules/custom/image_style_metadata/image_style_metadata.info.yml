@@ -1,0 +1,8 @@
+name: 'Image Style Metadata for JSON:API'
+type: module
+description: 'Expose configured image styles for image fields in JSON:API responses.'
+core_version_requirement: '^9 || ^10 || ^11'
+package: 'Custom'
+dependencies:
+  - drupal:jsonapi
+  - drupal:image

@@ -1,0 +1,48 @@
+uuid: 1b70696e-3178-4065-a0ab-6ba5d6a02124
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.user_name_image.field_background
+    - field.field.paragraph.user_name_image.field_user_image
+    - field.field.paragraph.user_name_image.field_user_name
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.user_name_image
+  module:
+    - focal_point
+id: paragraph.user_name_image.default
+targetEntityType: paragraph
+bundle: user_name_image
+mode: default
+content:
+  field_background:
+    type: image_focal_point
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+      preview_link: true
+      offsets: '50,50'
+    third_party_settings: {  }
+  field_user_image:
+    type: image_focal_point
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+      preview_link: true
+      offsets: '50,50'
+    third_party_settings: {  }
+  field_user_name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

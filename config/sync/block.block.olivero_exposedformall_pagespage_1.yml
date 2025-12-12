@@ -1,0 +1,25 @@
+uuid: 022fc740-289a-423c-9dd9-b8667f328995
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - olivero
+id: olivero_exposedformall_pagespage_1
+theme: olivero
+region: content_above
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:all_pages-page_1'
+settings:
+  id: 'views_exposed_filter_block:all_pages-page_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /all-pages

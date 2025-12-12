@@ -1,0 +1,18 @@
+uuid: 1a4f7583-cf6d-4cb0-b3ae-d216cfb26713
+langcode: en
+status: true
+dependencies:
+  module:
+    - block
+    - serialization
+    - user
+id: entity.block
+plugin_id: 'entity:block'
+granularity: resource
+configuration:
+  methods:
+    - GET
+  formats:
+    - json
+  authentication:
+    - cookie

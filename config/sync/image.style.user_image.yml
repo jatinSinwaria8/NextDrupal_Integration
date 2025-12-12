@@ -1,0 +1,17 @@
+uuid: fef78223-9afd-433d-a505-c9197d97fe4c
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: user_image
+label: 'User Image'
+effects:
+  87479edb-b9f7-446a-b4d4-714427a7f4f8:
+    uuid: 87479edb-b9f7-446a-b4d4-714427a7f4f8
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 150
+      height: 150
+      crop_type: focal_point

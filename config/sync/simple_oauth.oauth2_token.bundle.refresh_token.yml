@@ -1,0 +1,10 @@
+uuid: 31a36ce8-ce8f-4076-bb04-de77b08ef5fb
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: dTxawscb7hlymHgGQJP1DO58uotCWthP68yXbmv6LL8
+id: refresh_token
+label: 'Refresh token'
+description: 'The refresh token type.'
+locked: true

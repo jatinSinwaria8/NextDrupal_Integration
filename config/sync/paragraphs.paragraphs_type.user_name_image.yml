@@ -1,0 +1,10 @@
+uuid: 88f05222-b358-4ad7-a0dd-3020545a3e09
+langcode: en
+status: true
+dependencies: {  }
+id: user_name_image
+label: 'User name image'
+icon_uuid: null
+icon_default: null
+description: 'Input user name and image'
+behavior_plugins: {  }

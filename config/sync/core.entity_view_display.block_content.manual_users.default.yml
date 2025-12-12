@@ -1,0 +1,38 @@
+uuid: 8acc0e54-b75b-4ae5-a545-59dc58ae0f3f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.manual_users
+    - field.field.block_content.manual_users.field_block_background
+    - field.field.block_content.manual_users.field_user
+    - image.style.max_2600x2600
+  module:
+    - entity_reference_revisions
+    - image
+id: block_content.manual_users.default
+targetEntityType: block_content
+bundle: manual_users
+mode: default
+content:
+  field_block_background:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: max_2600x2600
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_user:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
